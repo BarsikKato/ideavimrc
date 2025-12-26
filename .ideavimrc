@@ -1,0 +1,18 @@
+set rnu
+set clipboard=unnamed
+set scrolloff=5
+
+set incsearch
+set ignorecase
+
+map Q gq
+
+Plug 'machakann/vim-highlightedyank'
+Plug 'tpope/vim-commentary'
+
+let mapleader = " "
+
+nmap <leader>e <Action>(ActivateProjectToolWindow)
+
+inoremap jj <Esc>
+nmap rr <Action>(RenameElement)
